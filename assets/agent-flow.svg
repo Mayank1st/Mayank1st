@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Autopilot negotiation agent: creator message, background worker, RAG context from Postgres and vector search, LLM draft, code guardrails, then send or block">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1e"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.7">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.22"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="0.55" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#64748b"/>
+    </marker>
+    <clipPath id="frame"><rect width="1000" height="360" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .box { fill: #111a2e; stroke: #ffffff; stroke-opacity: .1; }
+    .t { font-size: 14px; font-weight: 700; fill: #f1f5f9; }
+    .s { font-size: 11.5px; fill: #94a3b8; }
+    .wire { stroke: #475569; stroke-width: 1.6; fill: none; }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="360" fill="url(#bg)"/>
+    <rect width="1000" height="360" fill="url(#glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="359" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <g class="sans">
+    <text x="40" y="52" font-size="20" font-weight="800" fill="#f8fafc">How my autopilot negotiation agent sends a reply</text>
+    <text x="40" y="76" font-size="13" fill="#94a3b8">Remy, the AI influencer agent I'm building at QuickAds. The LLM writes the reply; plain code decides if it goes out.</text>
+  </g>
+
+  <!-- wires (drawn first, under the boxes) -->
+  <g class="wire" marker-end="url(#arrow)">
+    <path id="w1" d="M200 152H228"/>
+    <path id="w2" d="M390 152H418"/>
+    <path id="w3" d="M580 152H608"/>
+    <path id="w4" d="M770 152H798"/>
+    <path d="M445 262V192"/>
+    <path d="M555 262V192"/>
+    <path id="w5" d="M880 192V232"/>
+  </g>
+  <g class="wire">
+    <path d="M840 192V300H858" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- moving packets -->
+  <g fill="#22d3ee">
+    <circle r="3.5"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" path="M200 152H228"/></circle>
+    <circle r="3.5"><animateMotion dur="5s" begin="0.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" path="M390 152H418"/></circle>
+    <circle r="3.5" fill="#a78bfa"><animateMotion dur="5s" begin="0.9s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.14;1" calcMode="linear" path="M445 262V192"/></circle>
+    <circle r="3.5" fill="#a78bfa"><animateMotion dur="5s" begin="0.9s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.14;1" calcMode="linear" path="M555 262V192"/></circle>
+    <circle r="3.5"><animateMotion dur="5s" begin="1.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" path="M580 152H608"/></circle>
+    <circle r="3.5"><animateMotion dur="5s" begin="2.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" path="M770 152H798"/></circle>
+    <circle r="3.5" fill="#34d399"><animateMotion dur="5s" begin="2.8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" path="M880 192V232"/></circle>
+  </g>
+
+  <!-- main row -->
+  <g class="sans">
+    <rect class="box" x="40" y="112" width="160" height="80" rx="12"/>
+    <text class="mono" x="56" y="136" font-size="11" fill="#a78bfa">01</text>
+    <text class="t" x="56" y="158">Creator replies</text>
+    <text class="s" x="56" y="178">new chat message</text>
+
+    <rect class="box" x="230" y="112" width="160" height="80" rx="12"/>
+    <text class="mono" x="246" y="136" font-size="11" fill="#a78bfa">02</text>
+    <text class="t" x="246" y="158">Background worker</text>
+    <text class="s" x="246" y="178">off the request path</text>
+
+    <rect class="box" x="420" y="112" width="160" height="80" rx="12" stroke="#a78bfa" stroke-opacity=".55"/>
+    <text class="mono" x="436" y="136" font-size="11" fill="#a78bfa">03</text>
+    <text class="t" x="436" y="158">Build context</text>
+    <text class="s" x="436" y="178">RAG over campaign data</text>
+
+    <rect class="box" x="610" y="112" width="160" height="80" rx="12" stroke="#22d3ee" stroke-opacity=".55"/>
+    <text class="mono" x="626" y="136" font-size="11" fill="#22d3ee">04</text>
+    <text class="t" x="626" y="158">LLM drafts reply</text>
+    <text class="s" x="626" y="178">grounded in that context</text>
+
+    <rect class="box" x="800" y="112" width="160" height="80" rx="12" stroke="#34d399" stroke-opacity=".6"/>
+    <text class="mono" x="816" y="136" font-size="11" fill="#34d399">05</text>
+    <text class="t" x="816" y="158">Code guardrails</text>
+    <text class="s" x="816" y="178">price limit · per-chat lock</text>
+  </g>
+
+  <!-- data sources -->
+  <g class="sans">
+    <rect x="376" y="262" width="138" height="64" rx="10" fill="#0b1224" stroke="#a78bfa" stroke-opacity=".35" stroke-dasharray="4 4"/>
+    <text x="390" y="286" font-size="13" font-weight="700" fill="#e2e8f0">PostgreSQL</text>
+    <text x="390" y="306" font-size="11" fill="#94a3b8">brief · budget · chat</text>
+
+    <rect x="524" y="262" width="138" height="64" rx="10" fill="#0b1224" stroke="#a78bfa" stroke-opacity=".35" stroke-dasharray="4 4"/>
+    <text x="538" y="286" font-size="13" font-weight="700" fill="#e2e8f0">Vector search</text>
+    <text x="538" y="306" font-size="11" fill="#94a3b8">related context</text>
+  </g>
+
+  <!-- outcomes -->
+  <g class="sans">
+    <rect x="862" y="234" width="112" height="34" rx="17" fill="#052e1f" stroke="#34d399" stroke-opacity=".7"/>
+    <text x="880" y="256" font-size="12.5" font-weight="700" fill="#6ee7b7">✓ send reply</text>
+    <rect x="862" y="283" width="112" height="34" rx="17" fill="#2a1111" stroke="#f87171" stroke-opacity=".6"/>
+    <text x="878" y="305" font-size="12.5" font-weight="700" fill="#fca5a5">✕ don't send</text>
+  </g>
+</svg>
